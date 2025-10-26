@@ -1,0 +1,25 @@
+/* --- Hero Section Styles --- */
+.hero-section {
+    background: url('https://images.pexels.com/photos/18105/pexels-photo.jpg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1') no-repeat center center;
+    background-size: cover;
+    color: white;
+    padding: 4rem 0; /* CHANGED from 6rem to 4rem */
+    text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+}
+
+.hero-section h1 {
+    font-weight: 700;
+    font-size: 3rem; /* CHANGED from 3.5rem */
+}
+
+.hero-section .lead {
+    font-size: 1.25rem; /* CHANGED from 1.5rem */
+}
+
+.trust-indicators {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 1.5rem; /* CHANGED from 2rem */
+    font-weight: 500;
+}
